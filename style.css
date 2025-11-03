@@ -1,0 +1,62 @@
+h1{
+    font-family:'Courier New', Courier, monospace;
+    margin-bottom:50px;
+    display: flex;
+    justify-content: center;
+
+}
+
+
+#buttons{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    margin-bottom:50px ;   
+}
+#buttons button{
+    border:3px solid;
+    border-radius: 50%;
+}
+#buttons button img{
+    border-radius: 50%;
+}
+
+#roll{
+    font-size:50px;
+    margin-left:44%;
+    margin-top:10px;
+    border:3px solid;
+    border-radius: 20%;
+    
+}
+
+#display h2{
+    gap:200px;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+#display{
+    display: flex;
+    justify-content: center;
+    margin-top:50px;
+    gap:300px;
+    
+}
+#display div{
+    border:3px solid;
+    border-radius: 50%;
+}
+#display div img{
+   border-radius: 50%;
+   padding: 5px;
+}
+
+#result{
+    margin-left:10rem;
+    margin-top: 100px;
+    font-size: 40px;
+    
+
+}
+
+
